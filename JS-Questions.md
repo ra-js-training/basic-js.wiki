@@ -7,3 +7,5 @@
  > - done
 * `use strict` - what's this?
  > - done
+
+-- Q/A session was on the 11th of December
