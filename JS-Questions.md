@@ -13,3 +13,7 @@
 
 
 ***
+
+* New classes (similar to Java) VS `Blah.prototype = new Foo();` - how is important the second option? Is it still actual?
+
+* Promises - where do we need them? Backend programming - e.g. calling to multiple external services and doing something in the main thread in the same time...
